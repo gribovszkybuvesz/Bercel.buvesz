@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bercel Bűvész</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            background-color: #fefefe;
+            color: #111;
+        }
+
+        header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            margin: 0 20px;
+            text-decoration: none;
+            color: #111;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #e04e30;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 120px 20px 80px 20px;
+            background: linear-gradient(135deg, #e04e30, #ff784e);
+            color: white;
+        }
+
+        .hero-logo {
+            height: 240px;
+            margin-bottom: 40px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        #about {
+            padding-top: 80px;
+            padding-bottom: 40px;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 2rem;
+        }
+
+        #shows {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .shows {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .show-card {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .show-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 10px;
+            transition: transform 0.3s;
+            cursor: pointer;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        #contact {
+            padding: 60px 20px;
+            max-width: 500px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        #contact p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #111;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#about">Rólam</a>
+            <a href="#shows">Műsorok</a>
+            <a href="#gallery">Galéria</a>
+            <a href="#contact">Kapcsolat</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <img src="1000010969.png" alt="Bercel Bűvész Logo" height="700px" class="hero-logo" >
+        <h1>Bercel Bűvész</h1>
+        <p>Fedezd fel a varázslat világát, és csodáld meg a lenyűgöző bűvésztrükköket!</p>
+    </section>
+
+    <section id="about">
+        <h2>Rólam</h2>
+        <p>
+            Gribovszky Jenő Bercel vagyok, színpadi és mentál bűvész. Több éves tapasztalattal varázsolok el közönségeket különböző műsorokban, legyen szó születésnapokról, céges rendezvényekről vagy utcai varázslatról. Szenvedélyem a közönség szórakoztatása, a figyelem megragadása és az emberek mosolya. 
+        </p>
+        <p>
+            Minden előadásom egyedi élményt nyújt: kombinálom a klasszikus bűvésztrükköket a modern mentál trükkökkel, gondolatolvasással és pszichológiai játékokkal. Fontos számomra, hogy a nézők aktív részesei legyenek a varázslatnak, így minden műsor személyre szabott, interaktív és felejthetetlen.
+        </p>
+        <p>
+            Hiszek abban, hogy a bűvészet nem csak szórakoztatás, hanem élmény és emlék is. Célom, hogy a közönség ne csak lássa, hanem át is élje a varázslatot, és minden előadás után egy kis csodával gazdagabban távozzon.
+        </p>
+    </section>
+
+    <section id="shows">
+        <h2>Műsorok</h2>
+        <div class="shows">
+            <div class="show-card">
+                <h3>Színpadi Illúziók</h3>
+                <p>Nagyobb látványos trükkök színpadon, asztali és stand-up elemekkel kombinálva.</p>
+            </div>
+            <div class="show-card">
+                <h3>Mentál Trükkök</h3>
+                <p>Gondolatolvasás, előrejelzések és pszichológiai bűvészet a közönség szórakoztatására.</p>
+            </div>
+            <div class="show-card">
+                <h3>Street Magic</h3>
+                <p>Utcai varázslatok, közvetlen közönség interakcióval, közelről elbűvölve mindenkit.</p>
+            </div>
+            <div class="show-card">
+                <h3>Különleges Események</h3>
+                <p>Születésnapok, céges rendezvények, esküvők – testreszabott műsor minden alkalomra.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2>Galéria</h2>
+        <div class="gallery">
+            <img src="1000011214.jpg" alt="Bűvész kép 1">
+            <img src="1000011216.jpg" alt="Bűvész kép 2">
+            <img src="1000011217.jpg" alt="Bűvész kép 3">
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Kapcsolat</h2>
+        <p>Elérhetőségeim:</p>
+        <p>Telefon: +36 30 123 4567</p>
+        <p>Email: bercelbuvesz@gmail.com</p>
+    </section>
+
+    <footer>
+        &copy; 2025 Bercel Bűvész. Minden jog fenntartva.
+    </footer>
+</body>
+</html>
+
